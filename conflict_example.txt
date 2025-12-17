@@ -1,1 +1,2 @@
-content from develop branch
+Final merged content
+Resolved merge conflict between feature and dev branches
